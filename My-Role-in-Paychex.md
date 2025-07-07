@@ -1,4 +1,4 @@
-# # As a Test Automation Solution Lead of the HRS-Insurance department.
+# As a Test Automation Solution Lead of the HRS-Insurance department.
 1. Automation Testing System Creation: At Paychex, I created and implemented an automation-test system to migrate a disjointed system of individual automation platforms into one integrated, centralized proprietary automation platform.
 2. System Integration & Development: I built multiple tools/ systems to integrate and standardize the automation-test process throughout the department’s automation teams. This includes building wikis, video tutorials, and template Splunk dashboards/reports. Those products standardized work-product and facilitated automation integration at scale across the department, integrating over 10 agile teams.
 3. Attention to Detail: At Paychex, I oversaw and managed 13 different repositories, acting as a fail-safe for teams. I flagged and followed up with teams on sudden changes in pass-rates and guided teams through systems to further monitor automated testing.
